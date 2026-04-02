@@ -1,0 +1,41 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[20:05:25.190833] Configured Lic search path (23.02-s003): 5280@localhost
+
+Version: 23.10-p004_1, built Thu Feb 01 13:43:46 PST 2024
+Options: -batch -files .././cmds/syn.tcl -log .././logs/genus.log 
+Date:    Wed Apr 01 20:05:25 2026
+Host:    localhost.localdomain (x86_64 w/Linux 4.18.0-147.8.1.el8_1.x86_64) (1core*1cpu*1physical cpu*AMD Ryzen 7 4800H with Radeon Graphics 512KB) (7976460KB)
+PID:     111231
+OS:      Red Hat Enterprise Linux release 8.1 (Ootpa)
+
+Checking out license: Genus_Synthesis
+[20:05:25.272011] Periodic Lic check successful
+[20:05:25.796318] Feature usage summary:
+[20:05:25.796319] Genus_Synthesis
+
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (0 seconds elapsed).
+
+Loading tool scripts...
+Finished loading tool scripts (34 seconds elapsed).
+
+#@ Processing -files option
+@genus:root: 1> source .././cmds/syn.tcl
+File '.././cmds/syn.tcl' does not exist.
+Encountered problems processing file: .././cmds/syn.tcl
+
+Lic Summary:
+[20:05:59.001385] cdslmd servers: localhost
+[20:05:59.016552] Feature usage summary:
+[20:05:59.450903]   Genus_Synthesis  
+
